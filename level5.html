@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning List</title>
+</head>
+<body>
+  <ol type="A">
+   
+    <li>HTML</li>
+    <ol>
+       <li>Lavel 1</li>
+       <li>Lavel 2</li>
+    </ol>
+    <li>CSS</li>
+    <li>JavaScript</li>
+  </ol>
+ <ul>
+    <li>HTML</li>
+    <ul>
+       <li>Lavel 1</li>
+       <li>Lavel 2</li>
+    </ul>
+    <li>CSS</li>
+    <li>JavaScript</li>
+  </ul>
+ </ul>
+ <hr>
+ <table border="1">
+  <caption>Student Information</caption>
+  <colgroup>
+    <col style="background-color: lightgray">
+    <col style="background-color: lightblue">
+    <col style="background-color: lightgreen">
+  <tr>
+    <th colspan="1">Name</th>
+    <th colspan="1">Age</th>
+    <th colspan="1">City</th>
+  </tr>
+  <tr>
+    <td>Sanni Kumar</td>
+    <td>25</td>
+    <td>New York</td>
+  </tr>
+  <tr>
+    <td>John Doe</td>
+    <td>30</td>
+    <td>Los Angeles</td>
+  </tr>
+  <tr>
+    <td>Jane Smith</td>
+    <td>28</td>
+    <td>Chicago</td>
+  </tr>
+ </table>
+ <hr>
+ <p>Form</p>
+ <form action="/submit" method="post">
+  <label for="name">Name:</label><br>
+  <input type="text" id="name" name="name"><br>
+  <label for="password">Password:</label><br>
+  <input type="password" id="password" name="password"><br>
+  <label for="email">Email:</label><br>
+  <input type="email" id="email" name="email"><br>
+  <label for="message">Message:</label><br>
+  <textarea id="message" name="message"></textarea><br>
+  <input type="submit" value="Submit">
+  <hr>
+  <p>File Upload:</p>
+  <input type="file" id="file" name="file"> <br>
+  <input type="submit" value="Upload">    
+  <hr>
+  <input type="range" id="range" name="range" min="0" max="100"><br>
+  <input type="submit" value="Submit Range">
+  <hr>
+  <input type="color" id="color" name="color"><br>
+  <input type="submit" value="Submit Color">
+  <hr>
+  <input type="checkbox" id="checkbox" name="checkbox" value="option1">
+  <label for="checkbox"> Option 1</label><br> 
+  <input type="checkbox" id="checkbox2" name="checkbox2" value="option2">
+  <label for="checkbox2"> Option 2</label><br>
+  <input type="submit" value="Submit Checkbox">
+  <hr>
+  <----------->
+  <p>Complete the form</p>
+  <form>
+  <label for="username">Username:</label><br>
+  <input type="text" id="username" name="username"><br>
+  <label for="email">Email:</label><br>
+  <input type="email" id="email" name="email"><br>
+  <label for="password">Password:</label><br>
+  <input type="password" id="password" name="password"><br>
+  <input type="submit" value="Submit"><br>
+  <input type="radio" id="option1" name="option" value="option1">
+  <label for="option1"> Option 1</label><br>
+  <input type="radio" id="option2" name="option" value="option2">
+  <label for="option2"> Option 2</label><br>
+  <hr>
+  <textarea id="message" name="message" rows="4" cols="50"></textarea><br>
+  <input type="submit" value="Submit Message"><br>
+ </form>
+</body>
+</html>
